@@ -1,0 +1,88 @@
+header p {
+    font-family: fantasy;
+    font-size: 25px;
+    text-align: center;
+    color: white;
+}
+
+header {
+    background-color: black;
+    border: 2px solid white;
+    border-radius: 10px;
+}
+
+.one {
+    text-align: center;
+    font-family: cursive;
+    font-size: 25px;
+    color: white;
+    background-color: blue;
+    border: 2px solid red;
+    width: 35%;
+    margin: 0 auto;
+    border-radius: 100px;
+}
+
+main  {
+    margin: 10px;
+}
+
+body {
+    background-image: url("https://i.pinimg.com/736x/23/fb/c8/23fbc8619b5387daba9ac73064483d21.jpg")
+}
+
+.two {
+    font-size: 25px;
+    color: white;
+    background-color: blue;
+    border: 2px solid red;
+    width: 35%;
+    margin: 0 auto;
+    border-radius: 100px;
+}
+
+.three {
+    font-family: fantasy;
+    background-color: blue;
+    border: 2px solid red;
+    padding: 5px;
+    border-radius: 100px;
+    color: white;
+}
+
+main button {
+    color: white;
+    background-color: green;
+    font-size: 25px;
+}
+
+footer {
+    background-color: blue;
+    padding: 10px;
+}
+
+footer p {
+    background-color: #8fddf2;
+    padding: 5px;
+}
+
+.andy {
+    color: darkred;
+    font-size: 50px;
+    font-family: cursive;
+}
+
+.andy2 {
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.four {
+    color: rgb(83, 206, 255)
+}
+
+.five {
+    color: rgb(167, 84, 84);
+    font-size: 20px;
+    font-family: cursive;
+}
